@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Brainstorming"
+  short_description: "Design complex features and save a decision-ready specification"
+  default_prompt: "Use $brainstorming to analyze this complex request and save a design document."

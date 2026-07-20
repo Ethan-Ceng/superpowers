@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Verification"
+  short_description: "Require fresh evidence before any completion claim"
+  default_prompt: "Use $verification-before-completion to collect fresh evidence and determine the real final status."

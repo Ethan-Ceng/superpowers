@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hooks/session-start.js\"",
+          "commandWindows": "cmd.exe /d /c node \"%PLUGIN_ROOT%\\hooks\\session-start.js\"",
+            "timeout": 10,
+            "statusMessage": "Loading Supercoder workflow router"
+          }
+        ]
+      }
+    ]
+  }
+}

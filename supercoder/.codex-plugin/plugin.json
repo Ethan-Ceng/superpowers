@@ -1,0 +1,29 @@
+{
+  "name": "supercoder",
+  "version": "0.1.0+codex.20260716033037",
+  "description": "A lightweight, evidence-driven software engineering workflow for Codex.",
+  "author": {
+    "name": "Ethan"
+  },
+  "keywords": [
+    "coding",
+    "software-engineering",
+    "planning",
+    "debugging",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Supercoder",
+    "shortDescription": "Evidence-driven workflows for everyday coding",
+    "longDescription": "Supercoder routes Codex coding work through lightweight design, planning, branch execution, debugging, review, and verification gates.",
+    "developerName": "Ethan",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "Use Supercoder to classify this coding task and follow the appropriate engineering workflow."
+  }
+}

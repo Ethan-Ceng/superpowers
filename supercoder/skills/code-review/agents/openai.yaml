@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Code Review"
+  short_description: "Review correctness security tests and readiness before merging"
+  default_prompt: "Use $code-review to assess this change and give a severity-ranked merge decision."

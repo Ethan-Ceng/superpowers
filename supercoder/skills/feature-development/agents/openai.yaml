@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Feature Development"
+  short_description: "Execute complex feature plans on a standard isolated Git branch"
+  default_prompt: "Use $feature-development to execute this plan task by task and record verification evidence."

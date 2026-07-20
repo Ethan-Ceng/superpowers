@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Writing Plans"
+  short_description: "Create trackable execution plans from approved designs"
+  default_prompt: "Use $writing-plans to turn the approved design into a status-tracked implementation plan."

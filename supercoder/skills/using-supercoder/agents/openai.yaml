@@ -1,0 +1,4 @@
+interface:
+  display_name: "Using Supercoder"
+  short_description: "Route coding work through the right engineering workflow"
+  default_prompt: "Use $using-supercoder to classify this coding task and select the appropriate workflow."

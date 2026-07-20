@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Systematic Debugging"
+  short_description: "Prove root causes and protect fixes with regression tests"
+  default_prompt: "Use $systematic-debugging to reproduce this issue, prove the root cause, and make a minimal fix."

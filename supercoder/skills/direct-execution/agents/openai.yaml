@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supercoder Direct Execution"
+  short_description: "Make clear low-risk edits with the minimum relevant verification"
+  default_prompt: "Use $direct-execution for this small clear change and run the minimum relevant verification."
